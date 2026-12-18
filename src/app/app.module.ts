@@ -13,9 +13,10 @@ import { LoginComponent } from './features/auth/login/login.component';
 import { UserDashboard } from './features/dashboard/user-dashboard/user-dashboard.component';
 import { AdminDashboard } from './features/dashboard/admin-dashboard/admin-dashboard.component';
 import { MatIconModule } from '@angular/material/icon';
+import { AdminProductsComponent } from './features/products/admin-products/admin-products.component';
 
 @NgModule({
-  declarations: [App, LoginComponent, UserDashboard, AdminDashboard],
+  declarations: [App, LoginComponent, UserDashboard, AdminDashboard, AdminProductsComponent],
   imports: [
     BrowserModule,
     AppRoutingModule,
@@ -24,7 +25,7 @@ import { MatIconModule } from '@angular/material/icon';
     MatFormFieldModule,
     MatInputModule,
     MatButtonModule,
-    MatIconModule
+    MatIconModule,
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

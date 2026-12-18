@@ -5,6 +5,7 @@ import { UserDashboard } from './features/dashboard/user-dashboard/user-dashboar
 import { authGuard } from './guards/auth.guard';
 import { roleGuard } from './guards/role.guard';
 import { AdminDashboard } from './features/dashboard/admin-dashboard/admin-dashboard.component';
+import { AdminProductsComponent } from './features/products/admin-products/admin-products.component';
 
 const routes: Routes = [
   {
@@ -31,6 +32,12 @@ const routes: Routes = [
     data:{
       roles: ['admin', 'manager', 'viewer']
     }
+  },
+  {
+    path: 'admin/products',
+    component: AdminProductsComponent,
+    canActivate: [authGuard, roleGuard],
+    data: { roles: ['admin'] }
   },
   {
     path: '**',

@@ -1,0 +1,112 @@
+
+.admin-products-container {
+  padding: 24px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+
+  h1 {
+    margin: 0 0 8px;
+  }
+
+  p {
+    color: #666;
+    margin: 0;
+  }
+}
+
+.add-product-btn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f5f7fa;
+  font-weight: 600;
+}
+
+.active-status {
+  color: #16803c;
+  background: #dcfce7;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.inactive-status {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.edit-btn {
+  background: #e0edff;
+  color: #1d4ed8;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.loading-message {
+  text-align: center;
+  padding: 30px;
+}
+
+.error-message {
+  color: #b91c1c;
+  padding: 12px;
+  background: #fee2e2;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .admin-products-container {
+    padding: 16px;
+  }
+
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
